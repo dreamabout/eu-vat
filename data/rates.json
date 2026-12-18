@@ -1,9 +1,9 @@
 {
     "schema": 1,
-    "generated_at": "2026-10-24T08:19:05Z",
+    "generated_at": "2026-12-18T09:52:34Z",
     "window": {
-        "from": "2014-10-24",
-        "to": "2026-10-24"
+        "from": "2014-12-18",
+        "to": "2026-12-18"
     },
     "countries": {
         "AT": {
@@ -137,6 +137,12 @@
             ],
             "reduced": [
                 {
+                    "percent": "9.00",
+                    "class": "PARKING",
+                    "valid_from": "2026-07-01",
+                    "valid_to": null
+                },
+                {
                     "percent": "0.00",
                     "class": "REDUCED",
                     "valid_from": "2021-01-01",
@@ -164,6 +170,12 @@
                     "percent": "3.00",
                     "class": "SUPER_REDUCED",
                     "valid_from": "2024-01-01",
+                    "valid_to": null
+                },
+                {
+                    "percent": "5.00",
+                    "class": "SUPER_REDUCED",
+                    "valid_from": "2026-07-01",
                     "valid_to": null
                 }
             ]
